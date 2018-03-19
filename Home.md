@@ -1,4 +1,4 @@
-Welcome to the sxz wiki!
+欢迎观看《神修真》百科全书!
 
 [冲榜活动周期](https://github.com/theJoyfriend/sxz/wiki/%E7%A5%9E%E4%BF%AE%E7%9C%9F-%E5%86%B2%E6%A6%9C%E6%B4%BB%E5%8A%A8%E8%A1%A8)
 
@@ -6,3 +6,4 @@ Welcome to the sxz wiki!
 
 
 [联系作者](https://github.com/theJoyfriend/sxz/wiki/%E7%A5%9E%E4%BF%AE%E7%9C%9F)
+
